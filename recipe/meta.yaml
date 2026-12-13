@@ -3,7 +3,7 @@
 
 package:
   name: r-interprocess
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2ae56f966bb48f5dc69ec0cdb9a108cd1f6bcc4e3c296cf0541a291b01cd6da2
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
